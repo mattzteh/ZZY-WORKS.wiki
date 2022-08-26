@@ -30,3 +30,14 @@
 | specs       	| text      	| not null                  	|
 | created_at  	| datetime  	| not null                  	|
 | updated_at  	| datetime  	| not null                  	|
+***
+### `likes` table
+| column name 	| data type 	| details                        	|
+|-------------	|-----------	|--------------------------------	|
+| id          	| integer   	| not null, indexed, unique      	|
+| user_id     	| integer   	| not null, indexed, foreign key 	|
+| comment_id  	| integer   	| not null, indexed, foreign key 	|
+| product_id  	| integer   	| not null, indexed, foreign key 	|
+| created_at  	| datetime  	| not null                       	|
+| updated_at  	| datetime  	| not null                       	|
+

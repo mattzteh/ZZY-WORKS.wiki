@@ -27,7 +27,7 @@ Keebfans, a clone of kbdfans.com, is an e-commerce website specialized in sellin
 ## 7. Group Buys
 * Logged in users can join a 'group buy' to buy specific parts/keyboards from vendor
 
-## 8. Production READme
+## 8. Production README
 
 
 

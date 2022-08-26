@@ -24,8 +24,10 @@ Keebfans, a clone of kbdfans.com, is an e-commerce website specialized in sellin
 * Logged in users can like comments
 * Logged in users can remove likes from comments
 
-## Group Buys
+## 7. Group Buys
 * Logged in users can join a 'group buy' to buy specific parts/keyboards from vendor
+
+## 8. Production READme
 
 
 

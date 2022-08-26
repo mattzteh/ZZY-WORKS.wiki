@@ -12,10 +12,21 @@
 | created_at      	| datetime  	| not null                  	|
 | updated_at      	| datetime  	| not null                  	|
 
-index on `email, unique: true`
-index on `session_token, unique: true`
-`has_many comments`
-`has_many likes`
-`has_many waitlists`
-`has_many groupbuys`
+* index on `email, unique: true`
+* index on `session_token, unique: true`
+* `has_many comments`
+* `has_many likes`
+* `has_many waitlists`
+* `has_many groupbuys`
 ***
+### `products` table
+| column name 	| data type 	| details                   	|
+|-------------	|-----------	|---------------------------	|
+| id          	| integer   	| not null, indexed, unique 	|
+| name        	| string    	| not null, indexed, unique 	|
+| price       	| integer   	| not null, indexed         	|
+| color       	| string    	| n/a                       	|
+| material    	| string    	| n/a                       	|
+| specs       	| text      	| not null                  	|
+| created_at  	| datetime  	| not null                  	|
+| updated_at  	| datetime  	| not null                  	|

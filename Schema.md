@@ -1,5 +1,6 @@
 # Postgresql Database Schema
 
+### `users` table
 | column name     	| data type 	| details                   	|
 |-----------------	|-----------	|---------------------------	|
 | id              	| integer   	| not null, primary key     	|
@@ -15,4 +16,6 @@ index on `email, unique: true`
 index on `session_token, unique: true`
 `has_many comments`
 `has_many likes`
+`has_many waitlists`
+`has_many groupbuys`
 ***

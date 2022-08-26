@@ -4,5 +4,8 @@ Keebfans, a clone of kbdfans.com, is an e-commerce website specialized in sellin
 
 ## 1. Hosting on Heroku
 
+## 2. New account creation, login, and guest/demo login
+* 
+
 
 

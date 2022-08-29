@@ -14,8 +14,8 @@
     users: {
       1: {
         id: 1,
-        firstname: "Matt",    
-        lastname: "Teh",
+        first_name: "Matt",    
+        last_name: "Teh",
         email: "email@email.com",
       }
     },

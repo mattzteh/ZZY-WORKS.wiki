@@ -23,9 +23,14 @@
         1: {
            id: 1, 
            userId: 2,
-           chirpId: 1
+           productId: 1
         }
-    }
+    },
+    comments: {
+           id: 1,
+           userId: 2,
+           productId: 1
+        }
   },
   ui: {
     loading: true/false,
@@ -33,7 +38,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    commentForm: ["Comment body cannot be blank"],
   },
   session: { currentUserId: 25 }
 }

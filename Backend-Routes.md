@@ -3,9 +3,9 @@
 * `POST /api/users`
 * `PUTS/PATCH /api/users`
 
-### `session`
-* `POST /api/session`
-* `DELETE /api/session`
+### `cart_items`
+* `GET /api/cart_items`
+* `DELETE /api/cart_items`
 
 ### `products`
 * `GET /api/products`

@@ -1,6 +1,6 @@
 # Postgresql Database Schema
 
-### `users` table
+### `users`
 | column name     	| data type 	| details                   	|
 |-----------------	|-----------	|---------------------------	|
 | id              	| integer   	| not null, primary key     	|
@@ -19,7 +19,7 @@
 * `has_many waitlists`
 * `has_many groupbuys`
 ***
-### `products` table
+### `products`
 | column name 	| data type 	| details                   	|
 |-------------	|-----------	|---------------------------	|
 | id          	| integer   	| not null, indexed, unique 	|
@@ -31,7 +31,7 @@
 | created_at  	| datetime  	| not null                  	|
 | updated_at  	| datetime  	| not null                  	|
 ***
-### `likes` table
+### `likes`
 | column name 	| data type 	| details                        	|
 |-------------	|-----------	|--------------------------------	|
 | id          	| integer   	| not null, indexed, unique      	|

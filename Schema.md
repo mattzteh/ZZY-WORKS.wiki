@@ -30,6 +30,9 @@
 | `color`       	| string    	| n/a                       	|
 | `plate`    	| string    	| n/a                       	|
 | `specs`       	| text      	| not null                  	|
+| `optional_accesories`      	| string  	| not null                  	|
+| `include`      	| string  	| not null                  	|
+| `firmware`      	| string  	| n/a                  	|
 | `created_at`  	| datetime  	| not null                  	|
 | `updated_at`  	| datetime  	| not null                  	|
 ***

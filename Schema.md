@@ -12,8 +12,6 @@
 | `created_at`      	| datetime  	| not null                  	|
 | `updated_at`      	| datetime  	| not null                  	|
 
-
-
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 * `has_many comments`
@@ -36,6 +34,16 @@
 | `created_at`  	| datetime  	| not null                  	|
 | `updated_at`  	| datetime  	| not null                  	|
 ***
+### `cart_items`
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| user_id     | integer   | not null, foreign key |
+| product_id  | integer   | not null, foreign key |
+| quantity    | integer   | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+***
 ### `likes`
 | column name 	| data type 	| details                        	|
 |-------------	|-----------	|--------------------------------	|
@@ -52,8 +60,10 @@
 | `id`           | integer   | not null, primary key |
 | `commenter_id` | integer   | not null, foreign key |
 | `body`         | text      | not null              |
-| `product_id`   | integer  | not null, foreign_key              |
+| `product_id`   | integer  | not null, foreign_key  |
 | `created_at`   | datetime  | not null              |
 | `updated_at`   | datetime  | not null              |
+***
+
 
 

@@ -26,11 +26,8 @@
 | `name`        	| string    	| not null, indexed, unique 	|
 | `price`       	| integer   	| not null, indexed         	|
 | `color`       	| string    	| n/a                       	|
-| `plate`    	| string    	| n/a                       	|
-| `specs`       	| text      	| not null                  	|
-| `optional_accesories`      	| string  	| not null                  	|
-| `include`      	| string  	| not null                  	|
-| `firmware`      	| string  	| n/a                  	|
+| `description`       	| text      	| not null                  	|
+| `size`      	        | string  	| not null                  	|
 | `created_at`  	| datetime  	| not null                  	|
 | `updated_at`  	| datetime  	| not null                  	|
 ***

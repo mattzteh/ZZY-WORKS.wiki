@@ -45,4 +45,15 @@
 | `product_id`  	| integer   	| not null, indexed, foreign key 	|
 | `created_at`  	| datetime  	| not null                       	|
 | `updated_at`  	| datetime  	| not null                       	|
+***
+### `comments`
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| `id`           | integer   | not null, primary key |
+| `commenter_id` | integer   | not null, foreign key |
+| `body`         | text      | not null              |
+| `product_id`   | integer  | not null, foreign_key              |
+| `created_at`   | datetime  | not null              |
+| `updated_at`   | datetime  | not null              |
+
 

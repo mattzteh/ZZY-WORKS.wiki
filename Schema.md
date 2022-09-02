@@ -28,6 +28,7 @@
 | `color`       	| string    	| n/a                       	|
 | `description`       	| text      	| not null                  	|
 | `size`      	        | string  	| not null                  	|
+| `in_stock`      	| boolean  	| not null, default: false      |
 | `created_at`  	| datetime  	| not null                  	|
 | `updated_at`  	| datetime  	| not null                  	|
 ***

@@ -1,7 +1,6 @@
 ### `users`
-* `GET /api/users`
 * `POST /api/users`
-* `PUTS/PATCH /api/users`
+* `PUTS/PATCH /api/users` //optional for now
 
 ### `cart_items`
 * `GET /api/cart_items`

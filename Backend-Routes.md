@@ -4,7 +4,7 @@
 
 ### `cart_items`
 * `GET /api/cart_items`
-* `DELETE /api/cart_items`
+* `DELETE /api/cart_items/:id`
 
 ### `products`
 * `GET /api/products`
@@ -17,3 +17,4 @@
 ### `comments`
 * `POST /api/comments`
 * `DELETE /api/comments/:id`
+* `PATCH /api/comments/:id`
